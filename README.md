@@ -2,14 +2,24 @@
 
 **Find out which app is behind a macOS permission dialog.**
 
-macOS often shows dialogs like *“node” would like to access files on a removable volume*. It doesn't say which app started `node`, what it was running, or why. Who Asked opens a small window beside the dialog that tells you.
+Have you ever seen a macOS dialog like this and wondered where it came from?
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/window-dark.png">
-  <img src="images/window-light.png" width="440" alt="The Who Asked window, showing who started the program, its command, what it wants, when, and the likely reason">
-</picture>
+<img src="images/dialog.png" width="320" alt="A macOS dialog that says: “node” would like to access files on a removable volume. The buttons are Don't Allow and Allow.">
 
-It covers macOS privacy dialogs, such as files and folders, camera, microphone, contacts and screen recording. Password, keychain and firewall prompts work differently and aren't covered.
+It doesn't say which app started `node`, what it was running, or why. Who Asked opens a small window beside the dialog that tells you:
+
+<img src="images/side-by-side.png" width="798" alt="The same dialog with the Who Asked window beside it. The window shows that Terminal started a tool called photo-backup, the command it ran, what it wants, when it asked, and the likely reason.">
+
+*An example with made-up details.*
+
+It works with macOS privacy dialogs in general, such as requests for:
+
+- files on removable or network volumes, or in your Desktop, Documents or Downloads folder
+- the camera, microphone or screen recording
+- contacts, calendars, reminders or photos
+- control of another app
+
+Password, keychain and firewall prompts work differently and aren't covered.
 
 ## Install
 
